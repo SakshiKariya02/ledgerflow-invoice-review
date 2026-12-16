@@ -1,0 +1,43 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python environments and cache
+.venv/
+**/.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local databases and uploaded documents
+*.db
+*.sqlite
+*.sqlite3
+backend/storage/
+backend/data/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+dist-ssr/
+
+# Logs and local editor files
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.DS_Store
+.vscode/
+.idea/
+
+# Local sample invoice from starter project
+samples/sample-invoice.pdf
