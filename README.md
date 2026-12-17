@@ -1,4 +1,4 @@
-\# LedgerFlow — Invoice Review \& Finance Processing System
+**LedgerFlow — Invoice Review & Finance Processing System**
 
 
 
@@ -9,8 +9,7 @@ LedgerFlow is a full-stack invoice processing and finance review application des
 The application allows users to upload invoices, review extracted information, identify potential duplicates, validate financial details, assign General Ledger (GL) accounts and record finance approval or rejection decisions.
 
 
-
-\## Features
+**Features**
 
 
 
@@ -34,7 +33,7 @@ The application allows users to upload invoices, review extracted information, i
 
 
 
-\## Technology Stack
+**Technology Stack**
 
 
 
@@ -56,7 +55,7 @@ The application allows users to upload invoices, review extracted information, i
 
 
 
-\## Application Architecture
+**Application Architecture**
 
 
 
@@ -120,7 +119,7 @@ The application allows users to upload invoices, review extracted information, i
 
 
 
-\## Invoice Processing Workflow
+**Invoice Processing Workflow**
 
 
 
@@ -144,7 +143,7 @@ The application allows users to upload invoices, review extracted information, i
 
 
 
-\## General Ledger Categories
+**General Ledger Categories**
 
 
 
@@ -172,7 +171,7 @@ The prototype includes predefined accounting categories such as:
 
 
 
-\## Project Structure
+**Project Structure**
 
 
 
@@ -234,7 +233,7 @@ ledgerflow-invoice-review/
 
 
 
-\### Prerequisites
+**Prerequisites**
 
 
 
@@ -340,7 +339,7 @@ The frontend API configuration uses `VITE\\\_API\\\_BASE\\\_URL`. Set it to `htt
 
 
 
-\## Current Prototype Scope
+**Current Prototype Scope**
 
 
 
@@ -365,8 +364,7 @@ LedgerFlow is currently a locally runnable demonstration.
 Use synthetic invoices for testing. Do not upload confidential financial documents.
 
 
-
-\## Future Enhancements
+**Future Enhancements**
 
 
 
@@ -385,20 +383,13 @@ Use synthetic invoices for testing. Do not upload confidential financial documen
 \- Automated testing and deployment pipelines.
 
 
-
-\## Purpose
-
+**Purpose**
 
 
 This project demonstrates practical application of full-stack development, financial process automation, document processing, data validation, accounting workflows and business process improvement.
 
 
-
-
-
-
-
-\## Acknowledgements
+**Acknowledgements**
 
 
 
